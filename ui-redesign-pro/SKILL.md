@@ -3,6 +3,8 @@ name: "ui-redesign-pro"
 description: "Designs new UI or redesigns screens (Persian RTL-native or LTR) in five stages: evaluate current visual usability, list serious problems, generate three strongly different solutions, combine the best and improve every level, then write a short management defense document."
 ---
 
+
+
 # UI Redesign Pro (formerly Pixel Perfect UI / modern-ui-design)
 
 Note: if the `references/` files named below are not available in this skill, apply the same rules from the text itself and say so once.
@@ -443,3 +445,13 @@ Hairline dividers can be lighter than the control border because they carry no m
 - `references/typography-color.md`: type pairing, scales, color theory, WCAG contrast, 2025-2026 type and color trends including OKLCH.
 - `references/trend-research.md`: aesthetic galleries, how to search them live, and the "AI look" clichés to avoid.
 - `references/pattern-libraries.md`: UX-reasoning sources and pattern references; ignore entries that need a paid plan or login.
+
+
+## Maintenance and repository sync
+
+When the user asks to edit or update this skill, keep the installed personal skill and `https://github.com/alibabaeinote/ui-redesign-pro-skill` aligned. This maintenance step applies to changes to the skill itself.
+
+- Read the current installed copy and the repository's default branch before editing. Compare `SKILL.md` and its supporting files. Preserve newer changes from either copy and resolve differences from their history.
+- Apply the authorized edit to the installed skill and the repository under `ui-redesign-pro/`, including any changed references or assets. Follow the user's requested scope.
+- Run `python3 scripts/validate.py`, update the changelog and the normalized `SKILL.md` digest in `.cloud-sync-hash`, and save the repository update with a descriptive commit.
+- Read back the saved installed files and repository revision to verify the changed files match. Report any unresolved mismatch or unavailable destination.

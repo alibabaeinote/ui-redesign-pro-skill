@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- Record the owner-authorized maintenance workflow to keep installed personal skills and this repository aligned, including supporting files, validation, conflict checks and saved-content verification.
+
 ## 0.10.0 - 2026-11-15
 - **Restructured the method into five stages** (was steps 0 to 13): 1 evaluate current visual usability, 2 list the serious problems, 3 three better and strongly different solutions, 4 choose and combine the best and improve every level, 5 brief defense document. All earlier rules were kept and moved under these stages; section numbers changed (for example old step 13 is now 5.2).
 - New: Stage 2 owns the numbered problem list and baseline metrics; each of the three versions must carry a problem map and differ on at least 3 of 5 axes; new 4.3 (raise every level, including microcopy rules) and 4.4 (closure table for every P).

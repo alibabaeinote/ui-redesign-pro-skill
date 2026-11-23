@@ -20,6 +20,10 @@ Thank you for helping improve UI Redesign Pro. This is a text-based skill, so a 
 - Do not add personal information, client names or private URLs.
 - Persian text: keep numerals Latin, put Latin terms in parentheses after the Persian equivalent.
 
-## Sync from the account skill (one way, cloud to repo)
+## Keep installed skills and this repository aligned
 
-The skill is edited in the owner's Claude account. A scheduled task copies `SKILL.md` into this repo when the account copy changes: it runs `scripts/sync_from_cloud.py`, which compares a hash against `.cloud-sync-hash`, validates, and only then updates the file. Edits to `references/`, `docs/`, `evaluation/` and everything else are made in the repo and do not flow back to the account.
+For owner-authorized changes to UI Redesign Pro, compare the current installed skill (ChatGPT or Claude, as applicable) with the repository default branch before editing. Preserve newer changes from either copy and resolve conflicts using their history.
+
+Update `ui-redesign-pro/SKILL.md` and all changed supporting files in both destinations. Run `python3 scripts/validate.py`, record the change in `CHANGELOG.md`, and update `.cloud-sync-hash` with SHA-256 of `SKILL.md` after stripping trailing whitespace and appending one newline. Commit the repository change, then verify the saved contents in both destinations.
+
+`scripts/sync_from_cloud.py` is a manual one-way helper for `SKILL.md` only. It does not transfer reference files, reconcile independent edits, or verify installed copies. Use it only after comparing both destinations. A scheduled sync should not be assumed active from the presence of this script.
