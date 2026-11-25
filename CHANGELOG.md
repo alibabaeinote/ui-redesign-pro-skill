@@ -1,6 +1,10 @@
 # Changelog
 
 ## Unreleased
+- Require a semantic-only reset and a separate grayscale raw-wireframe gate before styled concepts or implementation; preserve exact content, UI copy, features/functions, navigation relationships and essential states.
+- Default to Rebuild; allow limited refinement only on explicit request. Recreate layout/grid, typography, color, components, graphics/icons, spacing/insets, content presentation, hierarchy, proportions and balance.
+- Add a modern, current, premium, clean, usable, ergonomic, minimal, high-contrast and noise-free acceptance bar; reject cosmetic restyles and record explicit preservation exceptions.
+- Protect content parity from density heuristics and require explicit authorization before copy rewriting.
 - Record the owner-authorized maintenance workflow to keep installed personal skills and this repository aligned, including supporting files, validation, conflict checks and saved-content verification.
 
 ## 0.10.0 - 2026-11-15
