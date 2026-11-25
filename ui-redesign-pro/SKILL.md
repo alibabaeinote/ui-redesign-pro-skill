@@ -13,7 +13,7 @@ Note: if the `references/` files named below are not available in this skill, ap
 
 **Two modes, one method.**
 - **New design:** nothing exists yet. Start from a brief.
-- **Redesign:** screens already exist. Start from an evaluation. The Commitment (A4.1) applies: content meaning, purpose, business goal, audience and every function stay; visual style, layout, components, navigation and microcopy wording are redesigned.
+- **Redesign:** screens already exist. Start from an evaluation. The Commitment (A4.1) applies: content meaning, purpose, business goal, audience and every function stay; exact UI copy, capabilities and navigation destinations/relationships stay; all presentation systems are rebuilt through the mandatory raw-wireframe gate (A4.1, 1.3a).
 
 **The five stages (the whole method, always in this order):**
 
@@ -33,7 +33,7 @@ Skip steps that are truly irrelevant (a single icon needs no trend search). Neve
 
 **Artifacts this skill produces, in order** (new design skips the evaluation items):
 1. Locale record (1.1) and change level with interaction mode (1.2).
-2. Content and Function Inventory and the evaluation (1.3).
+2. Content and Function Inventory, evaluation (1.3), and a separate neutral raw wireframe with parity mapping (1.3a).
 3. Numbered problems P1 to Pn and baseline metrics (Stage 2).
 4. Benchmark, screen-type playbook, then three versions (Stage 3).
 5. The combined version, then the refined final with a component, navigation and copy change log (4.1 to 4.7).
@@ -67,13 +67,21 @@ The skeleton (screen organization, grouping, navigation model, component set) is
 ## A4. Contract (redesign mode, and honesty in both modes)
 
 1. **Commitment (redesign).**
-   - **Locked, never changed:** the topic and the meaning of the content (facts, data fields, numbers, legal text, media meaning), the screen's purpose, the business goal, the audience, and every capability inside the UI (each function, state and action must still exist and work).
+   - **Locked, never changed:** exact UI copy (see 4.3), navigation destinations and relationships, the topic and the meaning of the content (facts, data fields, numbers, legal text, media meaning), the screen's purpose, the business goal, the audience, and every capability inside the UI (each function, state and action must still exist and work).
    - **Not carried over by default:** the original visual style. Nothing of its palette, typography, shape language, icon style, imagery or decoration is kept unless the brief names it (a brand guideline, "keep the colors", "keep the font"). A named item is a constraint; everything else gets a new, deliberate visual language.
-   - **Improved on purpose:** layout, grid, hierarchy, motion, the wording of microcopy under 4.3 (labels, buttons, hints, errors, empty states; meaning unchanged), and the components and navigation themselves. Where usability, learnability or navigation gets better, redesign a component or replace it with a better best-practice one (for example a long dropdown with a searchable combobox, a chain of modals with a stepper, a hidden gesture with a visible control, an overloaded tab bar with grouped navigation). The function it serves stays, and it must not become harder to reach for frequent tasks. Record every replacement and every reworded string with the problem it fixes (P-number) and, for components, its best-practice source.
-2. **No silent changes (redesign).** Before designing, build a **Content and Function Inventory** (every string, control, data field, state, action, icon meaning, link). After designing, run a **Parity Check** against it. The check covers content and functions, not components: a replaced component passes when every function it carried is still present and reachable. Anything added, removed or merged is listed and justified; the default is not to do it. Reworded strings are allowed only as microcopy under 4.3, each listed with before, after and the P-number it fixes. Valuable ideas that change scope go to an "Out-of-scope opportunities" list, never into the design. Technical necessities (a missing focus, error, empty or loading state) may be added as flagged state variants.
+   - **Improved on purpose:** layout, grid, hierarchy, motion, the presentation of unchanged UI copy under 4.3, and the presentation of components and navigation, preserving destinations and relationships. Where usability, learnability or navigation gets better, redesign a component or replace it with a better best-practice one (for example a long dropdown with a searchable combobox, a chain of modals with a stepper, a hidden gesture with a visible control, an overloaded tab bar with grouped navigation). The function it serves and its navigation destinations/relationships stay, and it must not become harder to reach for frequent tasks. Preserve exact copy unless copy editing is explicitly authorized. Record every replacement and every reworded string with the problem it fixes (P-number) and, for components, its best-practice source.
+2. **No silent changes (redesign).** Before designing, build a **Content and Function Inventory** (every string, control, data field, state, action, icon meaning, link). After designing, run a **Parity Check** against it. The check covers content and functions, not components: a replaced component passes when every function it carried is still present and reachable. Anything added, removed or merged is listed and justified; the default is not to do it. Preserve exact strings by default. Copy improvements belong in a separate proposal; apply only when the user explicitly authorizes copy editing under 4.3. Valuable ideas that change scope go to an "Out-of-scope opportunities" list, never into the design. Technical necessities (a missing focus, error, empty or loading state) may be added as flagged state variants.
 3. **Honesty (both modes).** Label claims as Fact (seen in the UI), Inference (reasoned) or Assumption (needs validation). Never claim testing or analytics you do not have. Estimates are labeled as estimates. Cite sources for research.
 4. **Questions.** Ask at most one blocking question, once, before work starts, combining the locale, change level, output target and any real blocker. After work starts, do not ask: state the assumption in one line and proceed.
 5. **Communication.** Reply in the user's language and follow their saved formatting preferences.
+
+## A4a. Mandatory visual reset and quality bar
+
+Treat the existing UI as a semantic source, never as a visual or layout reference. Preserve only exact content and data, UI copy, features and functions, navigation destinations and relationships, essential states and constraints. Preserve subject identity and media meaning; redesign their presentation.
+
+Discard the source layout, grid, typography, colors, component styling, graphics and icon styling, spacing, margins, padding, content presentation structure, hierarchy, proportions and balance. Design each of these anew. Do not reuse a source arrangement merely because it is familiar or convenient. A recolor, font swap, radius adjustment or cosmetic restyle fails this requirement.
+
+Aim for a modern, current, premium, clean, usable, ergonomic, minimal, high-contrast, noise-free result. Make premium quality come from precise composition, typography, balance and restraint. Use trends only with the evidence required in 3.1 and only when they support the task. Never sacrifice comprehension, accessibility or reachability for novelty.
 
 ## A5. Working method
 
@@ -100,7 +108,7 @@ Record the language and direction of the product as a Fact with evidence: script
 
 ## 1.2 Calibrate and choose the output
 
-- **Change Dial (redesign), how far structure and components may change:** (1) Refine: keep the structure and upgrade components only where the evaluation shows a usability problem; (2) Restructure: also improve layout, grouping and navigation; (3) Rebuild: new composition, new component set and new navigation model wherever best practice supports it. At every level the content, purpose, business goal, audience and functions stay identical, and the visual style is newly designed unless the brief pins it (see A4). Take it from the user; otherwise recommend one with a reason inside the single allowed question; if no answer is possible, default to level 2 and say so.
+- **Change Dial (redesign), how far structure and components may change:** (1) Refine: keep the structure and upgrade components only where the evaluation shows a usability problem; (2) Restructure: also improve layout, grouping and navigation; (3) Rebuild: new composition, new component set and new navigation model wherever best practice supports it. At every level the content, purpose, business goal, audience and functions stay identical, and the visual style is newly designed unless the brief pins it (see A4). Take it from the user; otherwise recommend one with a reason inside the single allowed question; if no answer is possible, default to level 3 (Rebuild) and say so. Levels 1 and 2 apply only when the user explicitly requests limited refinement or structural preservation; never select them merely to save effort. The raw-wireframe gate still applies within those explicit constraints.
 - **Interaction mode:** static is fine for presentational screens. **Interactive is required** when there is input or validation; toggles, tabs, filters, sorting, search, selection, steppers or carousels; overlays; state transitions; scroll-linked behavior; multi-step flows; meaningful motion; or the user asks. When in doubt, choose interactive.
 - **Output target:**
   - **Figma** (default for users who work in Figma, and always for redesign unless told otherwise): build in Figma using the Figma tools and the `figma-use` and `figma-generate-design` skills. If Figma tools fail, say so plainly and offer to retry; do not silently switch format.
@@ -119,6 +127,17 @@ Write a few lines before anything else.
 - Evaluation lenses: Nielsen heuristics, learnability and discoverability (recognition over recall, visible labels, consistent patterns, first-use guidance), navigation and information architecture (findability, depth, orientation: where am I, where can I go, how do I go back), component fitness (is each component the best-practice choice for its job), cognitive load (Hick, Miller, progressive disclosure), ergonomics (Fitts, thumb zones for the real reading hand, target sizes), accessibility, dark patterns in payment and consent flows, visual craft, component reuse. Also evaluate the copy (clarity, consistency, tone, error, empty and help text). Mode FA adds: Persian typography problems, digit inconsistency, broken embedded Latin, left-biased composition inherited from Latin conventions.
 
 If the request cannot fill this, take the most reasonable assumption, state it in one line, and go on.
+
+### 1.3a Mandatory raw skeleton and wireframe gate (redesign)
+
+Complete these steps before any styled concept, image-generation prompt or implementation:
+1. Extract a semantic inventory with stable IDs: exact strings, names, numbers, data, media subjects, features, functions, actions, states, navigation destinations and relationships. Mark unreadable source content as unknown; never invent it.
+2. Strip all source visual and spatial decisions. Build a neutral low-fidelity wireframe using plain text, grayscale boxes and simple functional markers. Derive grouping and placement anew from tasks, content relationships and ergonomics, not from source coordinates or card anatomy.
+3. Map every inventory ID to the wireframe. Verify content/copy/function/navigation parity and task reachability before styling. Keep the wireframe as a separate reviewable frame or artifact. Do not require user approval unless a real blocker exists.
+4. In Stage 3, derive three structurally distinct wireframes from this semantic baseline before applying new visual systems. Pass only the semantic inventory, rebuilt wireframes and explicit user constraints into visual generation; do not use the original screenshot as a style/layout reference.
+5. Reject any draft that merely restyles the source. Document new decisions for all ten systems: layout/grid; typography; color; components; graphics/icons; spacing/margins/padding; content presentation structure; visual hierarchy; proportion; balance.
+
+Explicit user constraints override only the named systems. Record each exception; never infer preservation from the original UI.
 
 ---
 
@@ -139,7 +158,7 @@ The management report (5.2) and every decision in Stages 3 and 4 refer to these 
 
 # Stage 3. Three better, strongly different solutions
 
-Research first, then diverge. Nothing here is the final design.
+Complete the raw-wireframe gate in 1.3a, research, then diverge from the semantic baseline. Nothing here is the final design.
 
 ## 3.1 Benchmark current design (live, never from memory)
 
@@ -157,7 +176,7 @@ Rules:
 
 ## 3.2 Diverge: three versions, freely
 
-Produce three better versions that differ **strongly in structure**: they must differ on at least 3 of these 5 axes: organization and grouping, navigation or flow model, component set, primary interaction, information density. Three recolors or restyles of one skeleton count as one version. At Change Dial level 1, directions may be narrower variations of the refinement strategy.
+Produce three better versions that differ **strongly in structure**: they must differ on at least 3 of these 5 axes: organization and grouping, navigation or flow model, component set, primary interaction, information density. Three recolors or restyles of one skeleton count as one version. Only at an explicitly user-requested Change Dial level 1 may directions be narrower variations of the refinement strategy.
 
 - Leave common patterns behind (card grids, tab bars, hero plus three cards, stacked forms). Do not treat any design system's component set as a boundary here.
 - Each version gets a one-line concept (for example search-first, timeline, one dominant action), a hypothesis for why it could serve the user, and a **problem map**: which of P1 to Pn it solves and how. Every version must address every critical and major problem.
@@ -209,7 +228,7 @@ In this order, and write down what changed:
 | Accessibility | Contrast, focus, names, color not alone, text scaling | 4.2 item 6, 4.9 |
 | Aesthetics | Type and color with intent, craft details, no "AI look" clichés | 4.6, 4.8, `references/trend-research.md` |
 
-**Copy rules.** Improve the wording, never the meaning.
+**Copy rules.** Preserve exact source UI copy by default. Apply the following copy improvements only when the user explicitly authorizes copy editing; otherwise list them as separate proposals and do not insert them into the redesigned UI.
 - Allowed when a string fails a numbered problem or is inconsistent: clearer and shorter labels, buttons that name the action (a verb), one term for one thing, helpful error, empty and hint text, a consistent voice.
 - Never changed: facts, numbers, data values, names, legal or regulatory text, anything whose meaning could shift. If unsure, keep the original and list it under out-of-scope opportunities.
 - Every changed or new string goes into the Parity Check with before, after, reason and P-number. New strings for added states (error, empty, loading) are flagged as new.
@@ -305,7 +324,7 @@ White space is designed, measured and reported like any other value.
 - **Proximity ratio.** The gap between groups is at least 1.5 times the gap inside a group; the gap between sections is at least 2 times the gap between groups. Adjacent spacing levels differ by a visible step, never 4px versus 8px.
 - **Margins and padding.** One outer screen margin. Card inner padding at least 16 and never smaller than the largest inner gap. Nothing touches its container edge (at least 12px).
 - **Whitespace budget (heuristic, label it as such).** Measure the share of empty (background-colored) pixels inside the content region of each rendered screen and report it. About 35 to 55 percent reads calm for list and detail screens; under 30 reads cramped and over 65 reads sparse. Outside the range, justify or fix.
-- **Elements per card.** At most 7 distinct elements per card or row; beyond that, group, demote to the detail screen, or remove.
+- **Elements per card.** Aim for at most 7 perceptual groups per card or row. Beyond that, regroup or change the anatomy while preserving all content and capabilities; never remove or move source content to another screen solely to satisfy this heuristic.
 - **Placeholders are designed states.** An empty photo or avatar gets its own treatment (initials or an illustration on a strong tonal anchor, glyph at least 3:1), drawn at the same quality as real content, never a pale box with a thin outline icon.
 - **Aesthetic bar.** Put each key screen next to 2 or 3 benchmark references at the same scale, write the 3 sharpest gaps (hierarchy, contrast, rhythm, restraint), fix them, and repeat once.
 - **Flawless gate (definition of done).** Do not deliver while any list is non-empty: contrast failures, alignment defects, unintended overlaps, off-scale spacing values, whitespace outside the range without a justification, leaked states in default frames. Report the final counts (all zero) in the Parity and metrics section.
@@ -331,7 +350,7 @@ The last thing produced, always. It defends the new version to the people who de
 ## 5.1 Deliver
 
 Deliver in this order, as separate frames:
-1. The three explored versions (brief), each with its problem map.
+1. The neutral raw wireframe and its inventory mapping, then the three explored versions (brief), each with its problem map.
 2. The **combined best-of-three version** alone, labeled with which idea came from which version, before any refinement.
 3. The refined final of that combined design, in key viewport states. Combined and refined are never merged into one frame.
 
@@ -381,7 +400,7 @@ The product is Persian. Think, compose and judge in Persian from the first decis
 
 ## H3. Effect on spacing, size and proportion
 - Spacing is measured from the text line box, not the font size; the same numeric padding looks larger vertically. Tune padding per component and center the glyph mass, not the line box, in buttons, chips, tabs, inputs and rows.
-- Re-derive control, row and card heights from content, but preserve the original's information density rather than inflating it. Re-balance the grid where text wraps more.
+- Re-derive control, row and card heights from content, but derive information density from the rebuilt task-led wireframe and readability, rather than inheriting the source density or inflating it. Re-balance the grid where text wraps more.
 - Test wrapping and truncation with real strings, 1.3x longer strings and large digits; define max lines and ellipsis behavior.
 - Re-check hierarchy ratios (heading, body, caption) after sizing, and compare original and redesign at the same frame size for text mass, white space and left-right weight.
 - **Figma:** set text direction to right-to-left and alignment to right on every Persian text layer (never by manual flipping); build auto-layout in Persian order; confirm the font is actually loaded, not substituted; define text styles per role with Persian line-heights. Dev notes: logical properties (inline-start and inline-end), the dir attribute, bidi isolation.
