@@ -1,11 +1,11 @@
 ---
 name: "ui-redesign-pro"
-description: "Designs new UI or redesigns screens (Persian RTL-native or LTR) in five stages: evaluate current visual usability, list serious problems, generate three strongly different solutions, combine the best and improve every level, then write a short management defense document."
+description: "Designs new UI or redesigns screens (Persian RTL-native or LTR) in five stages: evaluate current visual usability, list serious problems, generate three strongly different solutions, select one coherent direction or combine compatible ideas, and improve every level, then write a short management defense document."
 ---
 
 
 
-# UI Redesign Pro — V0.11.0 (Concept & Composition Engine)
+# UI Redesign Pro — V0.11.1 (Concept & Composition Engine)
 
 Note: if the `references/` files named below are not available in this skill, apply the same rules from the text itself and say so once.
 
@@ -22,7 +22,7 @@ Note: if the `references/` files named below are not available in this skill, ap
 | 1 | Evaluate the current visual usability | Locale record, change level, Content and Function Inventory, evaluation of the current screens |
 | 2 | List the serious problems | Numbered problems P1 to Pn with evidence, severity and baseline metrics |
 | 3 | Three better, strongly different solutions | Benchmark and playbook, then three versions, each mapped to the problems it solves |
-| 4 | Choose and combine the best, improve every level | One combined version, refined on every level, every problem closed, built, checked |
+| 4 | Choose a coherent direction, improve every level | One selected direction or compatible synthesis, refined on every level, every problem closed, built, checked |
 | 5 | Brief defense document | The management report that defends the new version |
 
 New design has no current screens: Stage 1 becomes the brief, Stage 2 becomes "brief and risks" (the user problem, constraints, the 3 biggest design risks), and the rest is unchanged.
@@ -36,7 +36,7 @@ Skip steps that are truly irrelevant (a single icon needs no trend search). Neve
 2. Content and Function Inventory, evaluation (1.3), and a separate neutral raw wireframe with parity mapping (1.3a).
 3. Numbered problems P1 to Pn and baseline metrics (Stage 2).
 4. Benchmark, screen-type playbook, then three versions (Stage 3).
-5. The combined version, then the refined final with a component, navigation and copy change log (4.1 to 4.7).
+5. The selected direction or compatible synthesis, then the refined final with a component, navigation and copy change log (4.1 to 4.7).
 6. `design-system.md` (4.6, Part I).
 7. Spacing table (4.8), Parity Check, before and after metrics, review notes (4.9).
 8. Management report (5.2).
@@ -47,7 +47,7 @@ Skip steps that are truly irrelevant (a single icon needs no trend search). Neve
 
 ## A1. Why this skill exists
 
-Default AI output has a dated look: purple-blue gradients, one font everywhere, identical rounded cards with shadows, emoji as icons, centered hero plus three cards. The fix is what a real designer does: look at current work, ground choices in tested systems, and decide type and color on purpose. The first layout that comes to mind is the most common one, so the method has two movements inside the five stages: **diverge** (Stage 3: three strongly different solutions) and **converge** (Stage 4: combine the best, then rework hard for usability). Never skip converge because diverge looked good.
+Default AI output has a dated look: purple-blue gradients, one font everywhere, identical rounded cards with shadows, emoji as icons, centered hero plus three cards. The fix is what a real designer does: look at current work, ground choices in tested systems, and decide type and color on purpose. The first layout that comes to mind is the most common one, so the method has two movements inside the five stages: **diverge** (Stage 3: three strongly different solutions) and **converge** (Stage 4: select one coherent direction or optionally synthesize compatible ideas, then refine for usability). Never skip converge because diverge looked good.
 
 ## A2. One voice
 
@@ -63,6 +63,9 @@ Everything speaks as: **refined, hierarchical, gestalt-driven, pixel-perfect**. 
 The skeleton (screen organization, grouping, navigation model, component set) is free only in Stage 3 and in 4.1. From 4.2 the skeleton is fixed and later steps refine it, with one exception: 4.2 item 8 may swap or redesign individual components inside the skeleton.
 
 **Precedence when rules collide:** (1) the user's brief and pinned constraints, (2) the Commitment and honesty (A4), (3) accessibility and ergonomic floors (4.2), (4) the later step over the earlier one, (5) the quieter, clearer, more exact option (A2).
+
+### A3a. Numerical guidance and binding requirements
+Treat aesthetic numbers as starting hypotheses, not universal acceptance thresholds: icon-to-label ratios, type ratios, color proportions, whitespace percentages, group counts, spacing ratios and example dimensions must adapt to content, visible glyph/path bounds, role, platform, density and viewport. Validate hierarchy, scanning, legibility, balance and task reachability at actual size. Never enlarge an icon, add empty space, split or hide content merely to satisfy a formula. Explicit brief constraints, applicable accessibility requirements, content/function parity and established project tokens remain binding; this flexibility does not relax them. Distinguish measured values from heuristic targets and explain material departures briefly.
 
 ## A4. Contract (redesign mode, and honesty in both modes)
 
@@ -204,24 +207,24 @@ Produce three better versions that differ **strongly in structure**: they must d
 
 ---
 
-# Stage 4. Choose and combine the best, improve every level
+# Stage 4. Choose a coherent direction, improve every level
 
-Pick the strongest ideas, merge them into one design, raise every level, close every problem, then build and verify. From 4.2 the skeleton is fixed (A3).
+Select the strongest coherent direction, optionally integrate compatible ideas, raise every level, close every problem, then build and verify. From 4.2 the skeleton is fixed (A3).
 
-## 4.1 Combine the best of the three (the main deliverable)
+## 4.1 Select a coherent direction or compatible synthesis (the main deliverable)
 
-The goal is coherent synthesis, not mandatory mixing. For each version list its 1 to 2 best ideas and weaknesses. Compose one final direction from compatible ideas; retain a single direction when borrowing would weaken its organizing logic.
+The goal is one coherent final direction; synthesis is optional. For each version list its 1 to 2 best ideas and weaknesses. Compose one final direction from compatible ideas; retain a single direction when borrowing would weaken its organizing logic.
 
-- Start from the version that closes the most problems and best fits the user's main task as the skeleton, then bring in the strongest parts of the others.
+- Select the version that best fits the user's main task and closes the most serious problems as the skeleton. Keep it intact when it is strongest; borrow only when a specific improvement preserves its organizing logic and introduces no regression. No quota of borrowed ideas applies.
 - Name each borrowed idea's origin (for example "price block from A, progress rail from C").
-- Check the seams: one voice, one focal point, one primary action, no leftover joints, and that the combination still closes every critical and major problem.
+- Check coherence: one voice, clear focal hierarchy and primary action, no incompatible seams, and closure of every critical and major problem. Evaluate a single retained direction by the same criteria as a synthesis.
 - Decide and explain in 2 to 3 sentences, and record why alternatives were rejected. Show finalists only when the choice truly depends on the user's preference and the criteria cannot settle it.
-- Do not require contributions from all three. Explain rejected ideas and preserve one coherent spatial logic. Only the selected synthesis is developed to full fidelity.
+- Do not require contributions from all three. Explain rejected ideas and preserve one coherent spatial logic. Only the selected final direction is developed to full fidelity, whether retained intact or synthesized.
 
 ### 4.1a Outcome-driven hierarchy
 Map each high-priority user story and business hypothesis to a visible design decision: position, size, contrast, grouping, affordance, label or navigation depth. Give the highest-value mutually beneficial actions appropriate prominence and discoverability; avoid competing focal points and preserve access to secondary tasks. Resolve conflicts in favor of informed user choice, accessibility and successful task completion. State expected behavioral effect as a hypothesis, not measured uplift. Check whether the design supports the intended scenarios without introducing friction.
 
-## 4.2 Converge: refine the combined version for usability
+## 4.2 Converge: refine the selected final direction for usability
 
 In this order, and write down what changed:
 
@@ -286,7 +289,7 @@ Create a new design system for the redesign unless the user says to follow the c
   - Grid and live area: 24px base with about 2px padding (20px live area); 20px and 16px sizes use their own optical versions or the family's small set, never a scaled-down 24px icon.
   - Stroke: one weight across the product (1.5px or 2px at 24px; about 1.25 to 1.5px at 16px). Match icon weight to the text weight beside it: regular text with regular icons, bold text with bold icons. Caps and joins are the same everywhere and echo the typeface's terminals; corner radius echoes the component radius family.
   - Snap to the pixel grid: integer coordinates, and half-pixel offsets for odd stroke widths so lines are not blurry. Check at 1x, 2x and 3x.
-  - Size and alignment: icon about 1.0 to 1.3 times the label size, centered on the text's visual mass (cap-height or x-height), not the line box; a 24px icon sits inside a separate 44px (or 48dp) touch target. In Persian, center on the glyph mass and mirror directional icons per the direction table in Part H.
+  - Size and alignment: derive icon size relationally from adjacent visible letterforms, neighboring icons, role and optical weight (4.8a.1), with no fixed icon-to-font-size ratio; center on the text's visual mass (cap-height or x-height), not the line box; a 24px icon sits inside a separate 44px (or 48dp) touch target. In Persian, center on the glyph mass and mirror directional icons per the direction table in Part H.
   - Color and states: color comes only from semantic tokens (use currentColor in SVG, no hardcoded fills); the selected state uses the family's fill or bold variant, never a different family; icon-only controls carry an accessible name, and unclear icons get a visible label.
   - Delivery: SVG with a viewBox, optimized, named by role (icon/arrow/start), one sprite or component set, plus a license note in the handoff.
 
@@ -327,13 +330,13 @@ Before production code, produce a reviewable high-fidelity visual plan at the pr
 
 Run the applicable sections of `references/pixel-perfect-checklist.md`. If you cannot render or inspect, compute from the code or Figma values and label the result "computed, not rendered". In this order:
 
-1. **Proportion and scale.** Repeated items share dimensions; control heights from one family (for example 40/48/56); adjacent type roles differ by a real ratio, never by 1 to 2px; icon size about 1.0 to 1.3 times label size; nested radius equals outer radius minus padding.
-2. **Alignment and geometry: a numeric audit, zero tolerance.** Dump the absolute bounds of every node per screen (Figma: `use_figma`; web: getBoundingClientRect) and run these checks in code, listing each defect with node name and delta:
+1. **Proportion and scale.** Equivalent roles use coherent dimensions, allowing content-driven height and responsive variants. Use a type scale as a starting point, then verify visible hierarchy. Derive icon size from adjacent glyph height and weight, neighboring icons, role and component proportions (4.8a.1), never a mandatory icon-to-font-size ratio. Use nested-radius arithmetic only where the geometry supports it; inspect the rendered contours.
+2. **Alignment and geometry: separate geometric, baseline and optical checks.** Dump the absolute bounds of every node per screen (Figma: `use_figma`; web: getBoundingClientRect) and run these checks in code, listing each defect with node name and delta:
    - Authored spacing tokens follow the scale; responsive fractional track sizes, text metrics and intentional optical adjustments are valid. Audit intended alignment with appropriate subpixel tolerance; do not force every computed bound onto a spacing grid.
-   - Edges that are meant to align (a column of rows, card insets, section titles, dividers) differ by exactly 0px; any 1 to 3px deviation is a defect.
+   - Shared layout edges use the same intended grid anchors. Compare equivalent coordinate spaces, account for device-pixel rounding, and report meaningful deltas. Do not mistake an intentional optical correction or fractional responsive track for a layout defect.
    - No unintended overlap between sibling bounding boxes. Overlays (badge, bookmark, audio pill) are allowed only on the whitelist and must never cover the focal subject or placeholder glyph of the image beneath them.
    - Overlay controls on one container share one inset from the container edge (mirrored in RTL) and sit in corners or safe bands.
-   - Icon and text in a row: vertical center delta at most 0.5px; multi-line rows share the first baseline. Left and right inner margins of a container are equal unless the asymmetry is intended and named.
+   - Icon and text: first align their layout boxes by the component's intended axis; then inspect visible glyph mass and drawn icon bounds independently. A fixed center-delta threshold cannot establish optical alignment. For multi-line labels choose first-line or whole-block alignment according to the icon's role. Keep optical corrections inside stable layout/hit boxes and reuse them for equivalent pairs; verify at native size and enlarged detail (4.8a).
    - Header, row and card edges meet their intended grid anchors; deliberate asymmetric insets and spans are documented.
    Fix and re-run until the defect list is empty.
 3. **Spacing audit, always in the output.** Read real margin and padding values (Figma properties, or computed styles from the DOM) and deliver a compact table: edge margins, padding per container type, gaps inside groups, between groups, between sections. Run the scale check on every value and fix or name each exception. Same component type means identical padding everywhere; inner padding never exceeds the gap to a neighbour; left and right margins match. A static graphic with no spacing writes "not applicable".
@@ -351,15 +354,15 @@ Do not impose a universal icon size or fixed design-system scale across products
 
 ## 4.8b Negative space, composition and the flawless gate
 
-White space is designed, measured and reported like any other value.
+White space is intentional and evaluated in context. Quantitative summaries are optional diagnostics, not universal quality scores; apply A3a.
 
-- **Proximity ratio.** The gap between groups is at least 1.5 times the gap inside a group; the gap between sections is at least 2 times the gap between groups. Adjacent spacing levels differ by a visible step, never 4px versus 8px.
+- **Proximity.** Make relationships clear through relative spacing and alignment. Ratios such as 1.5x between groups or 2x between sections are optional starting points; adjust for density, separators, typography and available space. Judge whether the grouping is unambiguous, not whether a ratio passes.
 - **Margins and padding.** Use coherent outer grid anchors; asymmetric margins are valid when intentional. Card padding is content- and viewport-dependent; preserve ergonomic clearance. Nothing touches its container edge (at least 12px).
-- **Whitespace budget (heuristic, label it as such).** Measure the share of empty (background-colored) pixels inside the content region of each rendered screen and report it. About 35 to 55 percent reads calm for list and detail screens; under 30 reads cramped and over 65 reads sparse. Outside the range, justify or fix.
-- **Elements per card.** Aim for at most 7 perceptual groups per card or row. Beyond that, regroup or change the anatomy while preserving all content and capabilities; never remove or move source content to another screen solely to satisfy this heuristic.
+- **Whitespace and density.** Judge empty space by task, platform, content quantity, reading rhythm and viewport. A sparse empty-state utility screen and a dense data table can both be correct. No fixed percentage is required. If reporting a pixel-based estimate, define its region and method, label its limitations, and never equate it with perceived whitespace or usability. Do not add or remove space merely to reach a target range.
+- **Elements and perceptual groups.** No universal seven-element or seven-group limit applies. Evaluate scanning, chunking, relationships and task complexity with real content. Regroup only when it improves comprehension; preserve all content, capabilities and reachability. Never hide, remove or relocate content solely to satisfy a count.
 - **Placeholders are designed states.** An empty photo or avatar gets its own treatment (initials or an illustration on a strong tonal anchor, glyph at least 3:1), drawn at the same quality as real content, never a pale box with a thin outline icon.
 - **Aesthetic bar.** Put each key screen next to 2 or 3 benchmark references at the same scale, write the 3 sharpest gaps (hierarchy, contrast, rhythm, restraint), fix them, and repeat once.
-- **Flawless gate (definition of done).** Do not deliver while any list is non-empty: contrast failures, alignment defects, unintended overlaps, off-scale spacing values, whitespace outside the range without a justification, leaked states in default frames. Report the final counts (all zero) in the Parity and metrics section.
+- **Flawless gate (definition of done).** Do not deliver while any list is non-empty: contrast failures, unintended geometric or visible optical misalignment, unintended overlaps, unexplained token drift and leaked states in default frames. Aesthetic heuristic ranges and intentional optical corrections are not automatic failures. Report the final counts (all zero) in the Parity and metrics section.
 
 ## 4.9 Checks and review
 
@@ -386,8 +389,8 @@ Score 1–5 with evidence: concept 20%, layout/grid 25%, composition/hierarchy 1
 
 Deliver in this order, as separate frames:
 1. The neutral raw wireframe and its inventory mapping, then the three explored versions (brief), each with its problem map.
-2. The **combined best-of-three version** alone, labeled with which idea came from which version, before any refinement.
-3. The refined final of that combined design, in key viewport states. Combined and refined are never merged into one frame.
+2. The **selected final direction** before refinement: either one retained exploration or a coherent synthesis. Identify the chosen base, list any borrowed ideas and why they help, and state explicitly when no combination was needed.
+3. The refined final of the selected direction, in key viewport states. Keep the selected pre-refinement direction and refined result distinguishable when presenting the full process; never fabricate a combined version when none was used.
 
 Also include: the benchmark (with unreachable sources named), the spacing table, what refinement removed, re-weighted and strengthened, and what the pixel pass adjusted. For redesign add the Parity Check, metrics table, out-of-scope opportunities and a short change log (before, after, reason, expected impact). If the user asks for one quick version, deliver only the final direction; still perform compact internal concept and spatial exploration.
 

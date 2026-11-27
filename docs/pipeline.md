@@ -4,7 +4,7 @@
 flowchart TD
   S1["1 Evaluate current visual usability<br/>1.1 locale, 1.2 calibrate, 1.3 inventory + evaluation"] --> S2["2 List the serious problems<br/>P1..Pn, evidence, severity, baseline metrics"]
   S2 --> S3["3 Three better, strongly different solutions<br/>3.1 benchmark + playbook, 3.2 diverge (problem map each)"]
-  S3 --> S4["4 Choose, combine, improve every level<br/>4.1 combine, 4.2 converge, 4.3 raise every level,<br/>4.4 close problems, 4.5 to 4.9 system, build, pixel pass, checks"]
+  S3 --> S4["4 Select a coherent direction, improve every level<br/>4.1 select or optionally synthesize, 4.2 converge, 4.3 raise every level,<br/>4.4 close problems, 4.5 to 4.9 system, build, pixel pass, checks"]
   S4 --> S5["5 Brief defense document<br/>5.1 deliver, 5.2 management report"]
   S4 -. skeleton-level problem found in 4.2 .-> S4
 ```

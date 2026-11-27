@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.11.1 - 2026-11-28
+- Treat aesthetic numerical guidance as contextual starting points; remove fixed icon/text ratios, whitespace quotas and seven-group caps from acceptance checks. Preserve accessibility requirements, project tokens and content/function parity.
+- Separate geometric, baseline and optical alignment checks; replace contradictory zero-delta requirements with role-aware visual inspection and reusable optical corrections.
+- Allow one coherent direction to remain intact; make synthesis optional throughout selection, metadata and delivery.
+- Reconcile the installed skill with the newer 0.11.0 source, retaining its semantic wireframe, exact-content parity, Kalameh, product intelligence and adaptive icon rules. Structural checks are not real-project usability validation.
+
 ## 0.11.0 - 2026-11-27
 - Add concept and spatial exploration, art direction before HTML, responsive rendered QA, weighted composition rubric and mandatory Kalameh for Persian redesigns.
 - Replace forced three-way synthesis and rigid geometry with coherent, intentional composition.

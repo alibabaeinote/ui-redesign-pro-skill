@@ -1,20 +1,20 @@
 # Pixel-Perfect Checklist (final pass, 4.8 and 4.9)
 
-Run the sections that apply. Each line is a pass or fail test. Label results "measured" or "computed, not rendered". Name every exception and say why it is intentional.
+Run the sections that apply. Distinguish binding requirements from contextual aesthetic guidance (SKILL.md A3a); heuristic ranges alone are not pass/fail tests. Label results "measured" or "computed, not rendered". Name every exception and say why it is intentional.
 
 ## 1. Proportion and scale
-- [ ] Repeated items (cards, rows, chips) share identical width, height and padding.
+- [ ] Equivalent component roles share coherent dimensions and padding; content-driven heights and responsive variants are intentional.
 - [ ] Control heights come from one family (for example 40 / 48 / 56); no one-off heights.
-- [ ] Adjacent type roles differ by a real ratio (about 1.2 to 1.33), never by 1 to 2 px.
-- [ ] Icon size is about 1.0 to 1.3 times the label size beside it.
-- [ ] Nested radius = outer radius minus padding.
-- [ ] Sizes are proportionate to the screen: primary action is the largest control, secondary is smaller.
+- [ ] Type roles have clear rendered hierarchy; ratios such as 1.2 to 1.33 are starting points, not mandatory thresholds.
+- [ ] Icon size and optical weight fit adjacent visible letterforms, neighboring icons, role and component proportions; no fixed icon-to-font-size ratio is required.
+- [ ] Nested contours look coherent; use outer radius minus padding only where that geometry applies.
+- [ ] Sizes fit the task and viewport; hierarchy can come from position, contrast or weight without making the primary control physically largest.
 
 ## 2. Alignment and geometry
 - [ ] Shared left/right (or start/end) guides for text, icons and controls.
-- [ ] No 1 px offsets; every coordinate on the grid (4 or 8 base), with half-pixel offsets only for odd stroke widths.
-- [ ] Optical corrections are deliberate (round shapes, play glyphs, text-to-icon centering) and recorded.
-- [ ] Baselines align in mixed rows; text is centered on glyph mass, not the line box.
+- [ ] Shared geometric anchors align in equivalent coordinate spaces; account for device-pixel rounding and responsive fractions. Authored spacing follows project tokens; deliberate optical adjustments are checked separately.
+- [ ] Inspect drawn path bounds and visible glyph mass at native size and enlarged detail; matching bounding boxes is not proof of optical alignment. Keep justified optical corrections inside stable layout and touch-target boxes, and record/reuse them.
+- [ ] Choose baseline, first-line or whole-block alignment by role. Check geometric alignment and perceived alignment independently; no universal center-delta threshold applies.
 
 ## 3. Spacing audit
 - [ ] Table delivered: edge margins, padding per container type, gaps inside groups, between groups, between sections.
@@ -38,7 +38,7 @@ Run the sections that apply. Each line is a pass or fail test. Label results "me
 ## 6. Color and contrast (computed)
 - [ ] Every text and UI pair has a computed ratio (primary text 7:1 or more target, secondary at least 4.5:1, icons, control borders and focus rings at least 3:1).
 - [ ] Color is never the only carrier of meaning; status colors pass color-vision-deficiency simulation.
-- [ ] Light and dark themes both checked; accent follows 60-30-10.
+- [ ] Light and dark themes both checked; color proportions fit the content and hierarchy (60-30-10 is optional guidance).
 
 ## 7. Icons and graphics
 - [ ] One family, one weight, license recorded, every meaning from the Inventory covered.
@@ -70,6 +70,7 @@ Run the sections that apply. Each line is a pass or fail test. Label results "me
 - [ ] Destructive actions are separated and confirmed or undoable.
 
 ## 12. Noise, balance and handoff
+- [ ] Density, whitespace and grouping support the task; no mandatory whitespace percentage or seven-element/group cap. Preserve all content and capabilities.
 - [ ] Grayscale and blur views: one focal point, balanced masses.
 - [ ] Squint test and 3-second test pass; primary action found first.
 - [ ] No hardcoded fills, strokes, radii, spacing or text properties outside variables and styles.
