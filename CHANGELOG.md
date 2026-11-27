@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## 0.11.0 - 2026-11-27
+- Add concept and spatial exploration, art direction before HTML, responsive rendered QA, weighted composition rubric and mandatory Kalameh for Persian redesigns.
+- Replace forced three-way synthesis and rigid geometry with coherent, intentional composition.
+- Installed-copy synchronization and real-project validation remain pending.
+
 - Require a semantic-only reset and a separate grayscale raw-wireframe gate before styled concepts or implementation; preserve exact content, UI copy, features/functions, navigation relationships and essential states.
 - Default to Rebuild; allow limited refinement only on explicit request. Recreate layout/grid, typography, color, components, graphics/icons, spacing/insets, content presentation, hierarchy, proportions and balance.
 - Add a modern, current, premium, clean, usable, ergonomic, minimal, high-contrast and noise-free acceptance bar; reject cosmetic restyles and record explicit preservation exceptions.
