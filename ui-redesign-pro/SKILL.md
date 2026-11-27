@@ -5,7 +5,7 @@ description: "Designs new UI or redesigns screens (Persian RTL-native or LTR) in
 
 
 
-# UI Redesign Pro (formerly Pixel Perfect UI / modern-ui-design)
+# UI Redesign Pro — V0.11.0 (Concept & Composition Engine)
 
 Note: if the `references/` files named below are not available in this skill, apply the same rules from the text itself and say so once.
 
@@ -82,6 +82,9 @@ Treat the existing UI as a semantic source, never as a visual or layout referenc
 Discard the source layout, grid, typography, colors, component styling, graphics and icon styling, spacing, margins, padding, content presentation structure, hierarchy, proportions and balance. Design each of these anew. Do not reuse a source arrangement merely because it is familiar or convenient. A recolor, font swap, radius adjustment or cosmetic restyle fails this requirement.
 
 Aim for a modern, current, premium, clean, usable, ergonomic, minimal, high-contrast, noise-free result. Make premium quality come from precise composition, typography, balance and restraint. Use trends only with the evidence required in 3.1 and only when they support the task. Never sacrifice comprehension, accessibility or reachability for novelty.
+
+## A4b. Concept and composition engine (V0.11.0)
+Act as a senior product designer, art director and creative frontend developer, in that order. Concept before components; composition before styling; design before implementation. Novelty must improve comprehension, identity or task performance, not merely decorate. Reject generic template output, gratuitous cards, uniform visual weight, arbitrary symmetry, empty hero areas and repetitive pill controls. Familiar patterns remain valid when justified by task fit. Preserve all A4 commitments.
 
 ## A5. Working method
 
@@ -174,6 +177,9 @@ Rules:
 - **Screen-type playbook.** For each screen type classified in Stage 2, write 5 to 8 proven practices (and extend its 3 to 5 failure modes), from the benchmark and established guidance, and apply them unless the original's content makes them impossible. Examples: checkout cuts fields, shows the total and trust cues early, and keeps the primary action reachable; a dashboard leads with the one key number, supports comparison and drill-down, and avoids chart junk; a form uses a single column, inline validation and clear error recovery; a list supports scanning with one consistent row anatomy. Feed the playbook into the decisions table of the management report (5.2).
 - Define one **signature idea**: a single product-specific visual or interaction concept (a type treatment, shape language, motion motif), justified by user value and kept systematic so it scales.
 
+### 3.1a Concept and spatial exploration gate
+Before styling or writing production HTML, develop three independent concept statements: user task, organizing metaphor, focal content, reading path, signature move and trade-off. Sketch three actual grayscale spatial compositions at the target viewport using real content. Compare alternatives such as editorial hierarchy, asymmetric split, modular grid, dominant focal region, cardless grouping and progressive disclosure; these are prompts, not templates. Choose grid columns, tracks, spans, gutters, alignment anchors, density and responsive reflow from content and task. Explicitly map primary/secondary/tertiary regions, visual mass, negative space, rhythm and reading order. Prefer proximity and alignment over enclosing every group in a card. A card needs a semantic or interaction reason. Do not force asymmetry, novelty or a hero on transactional screens. Record the grid and why it fits. Three directions must differ in spatial architecture, not merely color or component decoration; preserve task reachability and navigation relationships. Evaluate each at actual size before proceeding.
+
 ## 3.2 Diverge: three versions, freely
 
 Produce three better versions that differ **strongly in structure**: they must differ on at least 3 of these 5 axes: organization and grouping, navigation or flow model, component set, primary interaction, information density. Three recolors or restyles of one skeleton count as one version. Only at an explicitly user-requested Change Dial level 1 may directions be narrower variations of the refinement strategy.
@@ -192,13 +198,13 @@ Pick the strongest ideas, merge them into one design, raise every level, close e
 
 ## 4.1 Combine the best of the three (the main deliverable)
 
-The goal is to harvest, not to crown one winner. For each version list its 1 to 2 best ideas and its weaknesses. Compose **one combined version** that keeps the strongest ideas of all three and drops their weaknesses.
+The goal is coherent synthesis, not mandatory mixing. For each version list its 1 to 2 best ideas and weaknesses. Compose one final direction from compatible ideas; retain a single direction when borrowing would weaken its organizing logic.
 
 - Start from the version that closes the most problems and best fits the user's main task as the skeleton, then bring in the strongest parts of the others.
 - Name each borrowed idea's origin (for example "price block from A, progress rail from C").
 - Check the seams: one voice, one focal point, one primary action, no leftover joints, and that the combination still closes every critical and major problem.
 - Decide and explain in 2 to 3 sentences, and record why alternatives were rejected. Show finalists only when the choice truly depends on the user's preference and the criteria cannot settle it.
-- The combined version must visibly draw on all three. Picking one version and borrowing a detail does not satisfy this step. Only the combined version is developed to full fidelity.
+- Do not require contributions from all three. Explain rejected ideas and preserve one coherent spatial logic. Only the selected synthesis is developed to full fidelity.
 
 ## 4.2 Converge: refine the combined version for usability
 
@@ -278,6 +284,9 @@ Create a new design system for the redesign unless the user says to follow the c
 - **Components:** for each, anatomy, variants, sizes, the full state matrix (default, hover, focus-visible, pressed, disabled, loading, error, success, selected, empty), content rules and responsive behavior.
 - Persist everything in the design-system file (Part I).
 
+### 4.6a Art direction and implementation gate
+Before production code, produce a reviewable high-fidelity visual plan at the primary viewport: resolved grid, real content, typography, contrast, component anatomy, imagery and focal hierarchy. Specify responsive changes, not just proportional scaling. Critique the plan for generic composition, weak focal point, excessive containers, poor density, awkward gaps and visual imbalance. Revise before implementation. HTML is a realization medium, not the ideation medium; low-fidelity sketch markup is permitted but must not become production code by default.
+
 ## 4.7 Build
 
 **All targets:** every value maps to a token or a component variant; no magic numbers. Layout is auto-layout, flex or grid logic with constraints, not pixel positions. Content survives stress: 2x longer strings, very short strings, large numbers, missing images, 0, 1 and many items, error and offline, skeletons that match the final layout, text scaling to 200%.
@@ -291,7 +300,7 @@ Create a new design system for the redesign unless the user says to follow the c
 - **Interactive builds:** use interactive components, variants and variables so the prototype behaves like the product: inputs and validation, toggles, tabs, filters, overlays, loading to success or error, sticky or collapsing bars, multi-step flows. Use proper triggers, conditional logic, Smart Animate with the motion tokens. Every behavior in the Inventory gets a working interaction or a documented simulation (state which data and outcomes are simulated). Document an **Interaction Map** (trigger, action, result, motion token) and walk every path in preview. If a needed interaction cannot be created, build what is possible, list what could not be wired and why, and offer a coded prototype as an optional extra in the delivery note.
 - **File pages:** 1 Cover (name, version, locale mode, change level, interaction mode), 2 Original, 3 Audit, 4 Explorations, 5 Foundations, 6 Components, 7 Screens, 8 Flow and Prototype, 9 Handoff (includes the management report from 5.2), 10 QA.
 
-**Web:** real CSS with tokens as custom properties, responsive by default, purposeful motion only, real copy, performance-aware images (AVIF or WebP, SVG).
+**Web:** implement the approved visual plan with semantic HTML, CSS Grid for spatial regions and Flexbox for local alignment, custom-property tokens, fluid type where appropriate, logical properties, responsive tracks and purposeful motion. Use real copy, SVG and performance-aware images. Do not default to framework component templates. Render in a browser at the target viewport and representative narrow/wide widths; inspect screenshots against the visual plan, fix composition and interaction defects, then render again. Check overflow, wrapping, focus, reading order and content parity. If browser rendering is unavailable, explicitly mark visual QA incomplete; never claim a rendered pass.
 
 **Static graphic:** hand off to `canvas-design`, `pdf` or `pptx` with the decided palette, type pairing and layout motif.
 
@@ -303,12 +312,12 @@ Run the applicable sections of `references/pixel-perfect-checklist.md`. If you c
 
 1. **Proportion and scale.** Repeated items share dimensions; control heights from one family (for example 40/48/56); adjacent type roles differ by a real ratio, never by 1 to 2px; icon size about 1.0 to 1.3 times label size; nested radius equals outer radius minus padding.
 2. **Alignment and geometry: a numeric audit, zero tolerance.** Dump the absolute bounds of every node per screen (Figma: `use_figma`; web: getBoundingClientRect) and run these checks in code, listing each defect with node name and delta:
-   - Every x, y, width and height is an integer and on the spacing scale; named exceptions only.
+   - Authored spacing tokens follow the scale; responsive fractional track sizes, text metrics and intentional optical adjustments are valid. Audit intended alignment with appropriate subpixel tolerance; do not force every computed bound onto a spacing grid.
    - Edges that are meant to align (a column of rows, card insets, section titles, dividers) differ by exactly 0px; any 1 to 3px deviation is a defect.
    - No unintended overlap between sibling bounding boxes. Overlays (badge, bookmark, audio pill) are allowed only on the whitelist and must never cover the focal subject or placeholder glyph of the image beneath them.
    - Overlay controls on one container share one inset from the container edge (mirrored in RTL) and sit in corners or safe bands.
    - Icon and text in a row: vertical center delta at most 0.5px; multi-line rows share the first baseline. Left and right inner margins of a container are equal unless the asymmetry is intended and named.
-   - Header, row and card edges meet the same outer margin (one value, for example 16 or 20).
+   - Header, row and card edges meet their intended grid anchors; deliberate asymmetric insets and spans are documented.
    Fix and re-run until the defect list is empty.
 3. **Spacing audit, always in the output.** Read real margin and padding values (Figma properties, or computed styles from the DOM) and deliver a compact table: edge margins, padding per container type, gaps inside groups, between groups, between sections. Run the scale check on every value and fix or name each exception. Same component type means identical padding everywhere; inner padding never exceeds the gap to a neighbour; left and right margins match. A static graphic with no spacing writes "not applicable".
 4. **Micro-detail consistency.** Same stroke, radius, border width, shadow logic and icon grid.
@@ -322,7 +331,7 @@ An exception to any rule must be intentional and nameable.
 White space is designed, measured and reported like any other value.
 
 - **Proximity ratio.** The gap between groups is at least 1.5 times the gap inside a group; the gap between sections is at least 2 times the gap between groups. Adjacent spacing levels differ by a visible step, never 4px versus 8px.
-- **Margins and padding.** One outer screen margin. Card inner padding at least 16 and never smaller than the largest inner gap. Nothing touches its container edge (at least 12px).
+- **Margins and padding.** Use coherent outer grid anchors; asymmetric margins are valid when intentional. Card padding is content- and viewport-dependent; preserve ergonomic clearance. Nothing touches its container edge (at least 12px).
 - **Whitespace budget (heuristic, label it as such).** Measure the share of empty (background-colored) pixels inside the content region of each rendered screen and report it. About 35 to 55 percent reads calm for list and detail screens; under 30 reads cramped and over 65 reads sparse. Outside the range, justify or fix.
 - **Elements per card.** Aim for at most 7 perceptual groups per card or row. Beyond that, regroup or change the anatomy while preserving all content and capabilities; never remove or move source content to another screen solely to satisfy this heuristic.
 - **Placeholders are designed states.** An empty photo or avatar gets its own treatment (initials or an illustration on a strong tonal anchor, glyph at least 3:1), drawn at the same quality as real content, never a pale box with a thin outline icon.
@@ -347,6 +356,9 @@ White space is designed, measured and reported like any other value.
 
 The last thing produced, always. It defends the new version to the people who decide.
 
+### 4.9a Concept and composition evaluation
+Score 1–5 with evidence: concept 20%, layout/grid 25%, composition/hierarchy 15%, usability 15%, visual language 15%, implementation 10%. Adapt weights only with a stated task-specific reason. Any dimension below 4 triggers revision; parity, accessibility and critical task failures are hard blockers regardless of score. Inspect actual rendered screenshots for focal hierarchy, mass balance, rhythm, density, card discipline, alignment and responsive reflow. Distinguish self-review from independent review and untested hypotheses from evidence.
+
 ## 5.1 Deliver
 
 Deliver in this order, as separate frames:
@@ -354,7 +366,7 @@ Deliver in this order, as separate frames:
 2. The **combined best-of-three version** alone, labeled with which idea came from which version, before any refinement.
 3. The refined final of that combined design, in key viewport states. Combined and refined are never merged into one frame.
 
-Also include: the benchmark (with unreachable sources named), the spacing table, what refinement removed, re-weighted and strengthened, and what the pixel pass adjusted. For redesign add the Parity Check, metrics table, out-of-scope opportunities and a short change log (before, after, reason, expected impact). If the user asks for one quick version, skip exploration and say so.
+Also include: the benchmark (with unreachable sources named), the spacing table, what refinement removed, re-weighted and strengthened, and what the pixel pass adjusted. For redesign add the Parity Check, metrics table, out-of-scope opportunities and a short change log (before, after, reason, expected impact). If the user asks for one quick version, deliver only the final direction; still perform compact internal concept and spatial exploration.
 
 The chat reply stays short: locale decision, change level, interaction mode, what was made, the link, the 3 to 5 most important decisions, and what needs validation. Depth lives in the file.
 
@@ -397,6 +409,9 @@ The product is Persian. Think, compose and judge in Persian from the first decis
 - Line-height per role as a token (heuristics): body about 1.7 to 1.9, headings about 1.4 to 1.6, single-line labels not below 1.5 (protects dots from clipping, especially with truncation).
 - Hierarchy comes mainly from size steps, color and spacing; weight is secondary. Avoid weights below 400 under 18px; check bold does not clog counters. No faux italic, no uppercase logic.
 - Mixed lines: match x-height and visual weight rather than nominal size, align baselines, and keep digits and Latin brand names from looking oversized or too light.
+
+### H2a Kalameh and RTL web requirements
+For Persian redesigns use Kalameh (کلمه) as the primary typeface unless the user explicitly overrides it. Prefer Regular for body and Light for sufficiently large display roles; stronger weights selectively establish hierarchy. Preserve legibility floors. Load authorized local font assets when available, verify the actual rendered font, and disclose any fallback rather than silently substituting. Use native RTL composition, right-side back/navigation placement where appropriate, and semantic directional arrows.
 
 ## H3. Effect on spacing, size and proportion
 - Spacing is measured from the text line box, not the font size; the same numeric padding looks larger vertically. Tune padding per component and center the glyph mass, not the line box, in buttons, chips, tabs, inputs and rows.
