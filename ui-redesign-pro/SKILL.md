@@ -343,6 +343,9 @@ Run the applicable sections of `references/pixel-perfect-checklist.md`. If you c
 
 An exception to any rule must be intentional and nameable.
 
+### 4.8a Mandatory micro-alignment and optical alignment gate
+Audit alignment at screen, section, component and subcomponent levels. Distinguish geometric alignment, text baseline alignment and optical alignment. For icon–label pairs, dropdown chevrons, buttons, badges, avatars, input adornments and navigation items, align to the intended visual axis, not incidental inline baseline or line-box bounds. For HTML use explicit flex/grid alignment (e.g. inline-flex; align-items:center; gap: token), block SVG with explicit dimensions and non-shrinking icon boxes; avoid text glyphs as functional icons and accidental baseline alignment. Use baseline alignment intentionally for related text runs, not as a universal rule. Inspect SVG viewBox, path bounds, stroke weight, font cap-height/x-height and script-specific glyph metrics; centered boxes may still look misaligned. Apply small documented optical corrections only when needed after visual inspection; avoid arbitrary offsets or universal pixel nudges. Check shared edges, centers, consistent icon optical sizes, internal padding and text-to-icon gaps across repeated components. Inspect actual rendered screenshots at native size and enlarged detail (2x–3x), including different font sizes, weights, RTL/LTR, wrapping and responsive states. Fix visible misalignment and re-render before approval. A CSS declaration or matching bounding boxes alone is not proof of optical alignment. If rendered inspection is unavailable, mark alignment QA unverified. Example: a dropdown chevron next to a large username must visually align with the visible letterforms, not sit on the text baseline.
+
 ## 4.8b Negative space, composition and the flawless gate
 
 White space is designed, measured and reported like any other value.
