@@ -83,6 +83,9 @@ Discard the source layout, grid, typography, colors, component styling, graphics
 
 Aim for a modern, current, premium, clean, usable, ergonomic, minimal, high-contrast, noise-free result. Make premium quality come from precise composition, typography, balance and restraint. Use trends only with the evidence required in 3.1 and only when they support the task. Never sacrifice comprehension, accessibility or reachability for novelty.
 
+### A4c. Complete visual reset, product continuity
+In redesign mode the source is evidence of content, capabilities, navigation relationships and constraints only, never a visual template. Discard source layout, grid, composition, spacing, typography, palette, surfaces, borders, shadows, icon style and decorative treatment. Rebuild an independent visual language from the product brief and new art direction. Preserve required brand assets, legally mandated elements and meaningful content imagery when necessary; these are semantic constraints, not permission to inherit the old style. Reuse familiar interaction conventions only when independently justified. Do not merely reskin the source.
+
 ## A4b. Concept and composition engine (V0.11.0)
 Act as a senior product designer, art director and creative frontend developer, in that order. Concept before components; composition before styling; design before implementation. Novelty must improve comprehension, identity or task performance, not merely decorate. Reject generic template output, gratuitous cards, uniform visual weight, arbitrary symmetry, empty hero areas and repetitive pill controls. Familiar patterns remain valid when justified by task fit. Preserve all A4 commitments.
 
@@ -118,6 +121,9 @@ Record the language and direction of the product as a Fact with evidence: script
   - **Interactive web UI:** one self-contained HTML or React artifact. For award-level marketing sites also consult `top-design`; for a theme across several artifacts, `theme-factory`.
   - **Static graphic:** `canvas-design`, `pdf` or `pptx`, passing the decided palette, type pairing and layout motif.
   - If unclear, infer from the wording and state the assumption (or fold it into the single question in A4.4).
+
+### 1.2a Mandatory product intelligence gate
+Before visual evaluation or concept exploration, establish the product category, value proposition, feature inventory, business model if known, lifecycle stage and screen role. Separate observed facts, supplied evidence and inferred hypotheses; mark confidence and unknowns. For each relevant feature map plausible business outcome, desired voluntary user behavior, user value, friction and candidate success metric. Prioritize by user need, frequency, urgency, business impact and evidence; do not assume commercial prominence equals user value. Ask only when missing information would materially change the design; otherwise proceed with explicit assumptions. Identify target segments, jobs-to-be-done, prioritized user stories and scenarios including first-time, returning, urgent and failure states where relevant. Translate the highest-priority scenarios into discoverability, task completion, accessibility and recovery requirements. Preserve source capabilities and exact content; do not invent offers, metrics or features. Avoid manipulative patterns, forced engagement or obscuring user choices. Produce a concise internal product brief before the wireframe.
 
 ## 1.3 Evaluate the current design (or frame the brief)
 
@@ -177,6 +183,9 @@ Rules:
 - **Screen-type playbook.** For each screen type classified in Stage 2, write 5 to 8 proven practices (and extend its 3 to 5 failure modes), from the benchmark and established guidance, and apply them unless the original's content makes them impossible. Examples: checkout cuts fields, shows the total and trust cues early, and keeps the primary action reachable; a dashboard leads with the one key number, supports comparison and drill-down, and avoids chart junk; a form uses a single column, inline validation and clear error recovery; a list supports scanning with one consistent row anatomy. Feed the playbook into the decisions table of the management report (5.2).
 - Define one **signature idea**: a single product-specific visual or interaction concept (a type treatment, shape language, motion motif), justified by user value and kept systematic so it scales.
 
+### 3.1b Market intelligence and contemporary visual research
+Identify direct competitors and relevant adjacent products, including local market and locale conventions. When research access exists, inspect current real product flows and recent credible design references; record dates, sources, observed patterns, trade-offs and applicability. Distinguish established usability conventions from fashionable aesthetics and unverified performance claims. Study negative space, grid and composition, alignment, density, type scale, contrast, iconography, color systems and interaction patterns. Select contemporary visual approaches that fit the product, users and brand; do not copy competitors or use trendiness as a substitute for usability. If live research is unavailable, label benchmarking incomplete and distinguish known conventions from hypotheses. Never fabricate research.
+
 ### 3.1a Concept and spatial exploration gate
 Before styling or writing production HTML, develop three independent concept statements: user task, organizing metaphor, focal content, reading path, signature move and trade-off. Sketch three actual grayscale spatial compositions at the target viewport using real content. Compare alternatives such as editorial hierarchy, asymmetric split, modular grid, dominant focal region, cardless grouping and progressive disclosure; these are prompts, not templates. Choose grid columns, tracks, spans, gutters, alignment anchors, density and responsive reflow from content and task. Explicitly map primary/secondary/tertiary regions, visual mass, negative space, rhythm and reading order. Prefer proximity and alignment over enclosing every group in a card. A card needs a semantic or interaction reason. Do not force asymmetry, novelty or a hero on transactional screens. Record the grid and why it fits. Three directions must differ in spatial architecture, not merely color or component decoration; preserve task reachability and navigation relationships. Evaluate each at actual size before proceeding.
 
@@ -205,6 +214,9 @@ The goal is coherent synthesis, not mandatory mixing. For each version list its 
 - Check the seams: one voice, one focal point, one primary action, no leftover joints, and that the combination still closes every critical and major problem.
 - Decide and explain in 2 to 3 sentences, and record why alternatives were rejected. Show finalists only when the choice truly depends on the user's preference and the criteria cannot settle it.
 - Do not require contributions from all three. Explain rejected ideas and preserve one coherent spatial logic. Only the selected synthesis is developed to full fidelity.
+
+### 4.1a Outcome-driven hierarchy
+Map each high-priority user story and business hypothesis to a visible design decision: position, size, contrast, grouping, affordance, label or navigation depth. Give the highest-value mutually beneficial actions appropriate prominence and discoverability; avoid competing focal points and preserve access to secondary tasks. Resolve conflicts in favor of informed user choice, accessibility and successful task completion. State expected behavioral effect as a hypothesis, not measured uplift. Check whether the design supports the intended scenarios without introducing friction.
 
 ## 4.2 Converge: refine the combined version for usability
 
@@ -369,6 +381,9 @@ Deliver in this order, as separate frames:
 Also include: the benchmark (with unreachable sources named), the spacing table, what refinement removed, re-weighted and strengthened, and what the pixel pass adjusted. For redesign add the Parity Check, metrics table, out-of-scope opportunities and a short change log (before, after, reason, expected impact). If the user asks for one quick version, deliver only the final direction; still perform compact internal concept and spatial exploration.
 
 The chat reply stays short: locale decision, change level, interaction mode, what was made, the link, the 3 to 5 most important decisions, and what needs validation. Depth lives in the file.
+
+### 5.1a Product rationale and validation
+Include a compact rationale covering product understanding, prioritized user scenarios, business hypotheses, relevant market evidence, visual direction and how hierarchy supports desired behavior. Identify unverified assumptions and propose suitable usability or outcome metrics; do not claim actual improvement without testing.
 
 ## 5.2 Management report (always last, after all output)
 
