@@ -83,6 +83,9 @@ Discard the source layout, grid, typography, colors, component styling, graphics
 
 Aim for a modern, current, premium, clean, usable, ergonomic, minimal, high-contrast, noise-free result. Make premium quality come from precise composition, typography, balance and restraint. Use trends only with the evidence required in 3.1 and only when they support the task. Never sacrifice comprehension, accessibility or reachability for novelty.
 
+### A4d. Source product is the binding redesign brief (mandatory)
+Visual redesign is the default scope, not product redesign. Treat the existing UI and supplied product context as the binding brief. Preserve ALL visible content and UI copy, exact data, features, actions, controls, states, navigation destinations, relationships and available user journeys. Inventory them before wireframing and verify one-to-one semantic and functional parity before delivery. Do not omit, truncate, invent, rename, merge away, disable or silently replace capabilities or navigation; do not infer unseen screens as facts. Reorganize visual layout and hierarchy freely only when all original content and capabilities remain accessible with equivalent meaning and task reachability. Business and market insights inform visual emphasis, not permission to change scope. A better component may be proposed or substituted only when it preserves semantics, functionality, states, accessibility and navigation; explain the rationale and trade-offs. Any change to copy, feature scope, interaction behavior or information architecture beyond equivalent presentation must be a separate optional recommendation requiring user approval, not silently implemented. Preserve meaningful brand/content assets, but inherit no source visual styling. If source information is incomplete, explicitly identify the gap. A parity failure blocks final approval; do not claim untested behavior works.
+
 ### A4c. Complete visual reset, product continuity
 In redesign mode the source is evidence of content, capabilities, navigation relationships and constraints only, never a visual template. Discard source layout, grid, composition, spacing, typography, palette, surfaces, borders, shadows, icon style and decorative treatment. Rebuild an independent visual language from the product brief and new art direction. Preserve required brand assets, legally mandated elements and meaningful content imagery when necessary; these are semantic constraints, not permission to inherit the old style. Reuse familiar interaction conventions only when independently justified. Do not merely reskin the source.
 
@@ -253,6 +256,8 @@ In this order, and write down what changed:
 - Mode FA: natural Persian, not translation from English; follow Part H for digits, punctuation and embedded Latin.
 
 ## 4.4 Close the problems (traceability)
+
+Mandatory source-to-output parity audit: map every original content item, capability, control, state and navigation destination to its redesigned counterpart. Report omissions or unverified interactions as blockers; separate optional product/UX changes from the delivered visual redesign.
 
 Write a closure table for every P: **P-number | fix (version or step that solves it) | evidence after (number or check) | status** (closed, partly closed, open with reason). A critical or major problem may not stay open without a stated reason and a next step. Any decision that matches no problem is labeled "identity or brand choice". Add anything new the redesign introduced and its mitigation (a regression is reported, not hidden).
 
