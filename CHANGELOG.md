@@ -1,5 +1,8 @@
 # Changelog
 
+## Licensing update — 2026-12-08
+- Adopt UI Redesign Pro Free Use License v1.0 prospectively; preserve prior MIT rights and notices. No functional skill version or methodology change.
+
 ## 0.11.1 - 2026-11-28
 - Treat aesthetic numerical guidance as contextual starting points; remove fixed icon/text ratios, whitespace quotas and seven-group caps from acceptance checks. Preserve accessibility requirements, project tokens and content/function parity.
 - Separate geometric, baseline and optical alignment checks; replace contradictory zero-delta requirements with role-aware visual inspection and reusable optical corrections.
