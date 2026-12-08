@@ -25,7 +25,7 @@ Give it a screen (image, Figma link, HTML or description) and a short brief. Say
 - `scripts/validate.py`: package checks, also run in CI.
 
 ### License
-MIT. See `LICENSE`.
+Copyright © 2026 Ali Babaei. New publications use the [UI Redesign Pro — Free Use License v1.0](LICENSE): free personal, educational, professional and internal organizational use, including paid projects. Public redistribution and commercial sale of the skill itself require written permission, except where prior MIT rights, applicable law or GitHub terms permit them. Previously MIT-licensed material retains its existing rights; see [legacy MIT notice](LICENSE-MIT-LEGACY). Source available, not an open-source license.
 
 ## فارسی
 
@@ -50,4 +50,4 @@ MIT. See `LICENSE`.
 - `scripts/validate.py`: بررسی خودکار بسته، در CI هم اجرا می‌شود.
 
 ### مجوز
-MIT. فایل `LICENSE` را ببینید.
+حق مؤلف © ۲۰۲۶ علی بابایی. انتشارهای جدید تحت [مجوز استفاده رایگان نسخهٔ ۱٫۰](LICENSE) هستند: استفاده شخصی، آموزشی، حرفه‌ای و داخلی سازمان‌ها، از جمله پروژه‌های درآمدزا، رایگان است. فروش یا بازنشر عمومی خود اسکیل نیازمند اجازه کتبی است، مگر در حدود حقوق قبلی MIT، قانون یا شرایط گیت‌هاب. حقوق مواد قبلاً منتشرشده تحت MIT محفوظ است؛ [مجوز پیشین](LICENSE-MIT-LEGACY) را ببینید. مجوز جدید متن‌باز نیست.
