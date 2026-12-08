@@ -7,6 +7,8 @@ description: "Designs new UI or redesigns screens (Persian RTL-native or LTR) in
 
 # UI Redesign Pro — V0.11.1 (Concept & Composition Engine)
 
+Copyright © 2026 Ali Babaei. See the [Free Use License v1.0](LICENSE) and [legacy MIT notice](LICENSE-MIT-LEGACY). Prior MIT rights remain intact; the new license applies prospectively.
+
 Note: if the `references/` files named below are not available in this skill, apply the same rules from the text itself and say so once.
 
 ## How to use this skill
